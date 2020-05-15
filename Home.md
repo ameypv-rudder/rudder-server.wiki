@@ -9,7 +9,7 @@ This wiki contains some additional useful information about RudderStack and its 
 # Useful Links
 
 - [RudderStack Architecture](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Architecture)
-- [RudderStack Setup Instructions]()
+- [RudderStack Setup Instructions](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Setup-Instructions)
 - [RudderStack Client SDKs]()
 - [RudderStack Config Generator]()
 - [Telemetry for Measuring Performance and Diagnostics]()
