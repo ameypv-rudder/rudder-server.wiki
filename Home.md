@@ -12,4 +12,3 @@ This wiki contains some additional useful information about RudderStack and its 
 - [RudderStack Setup Instructions](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Setup-Instructions)
 - [RudderStack Client SDKs](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Client-SDKs)
 - [RudderStack Config Generator](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Config-Generator)
-- [Telemetry for Measuring Performance and Diagnostics](https://github.com/ameypv-rudder/rudder-server/wiki/Telemetry-for-Measuring-Performance-and-Diagnostics)
