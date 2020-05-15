@@ -1,5 +1,5 @@
 
-RudderStack is an independent, stand-alone system with dependency only on the database (PostgreSQL). It consists of 3 major components, namely the Control Plane, Data Plane, and a Transformation module. A broad, high-level view of RudderStack’s architecture is as shown in the diagram below:
+RudderStack is an independent, stand-alone system with dependency only on the database (PostgreSQL). It consists of 3 major components, namely the **Control Plane**, **Data Plane**, and a **Transformation** module. A broad, high-level view of RudderStack’s architecture is as shown in the diagram below:
 
 ![Architecture](https://gblobscdn.gitbook.com/assets%2F-Lq5Ea6fHVg3dSxMCgyQ%2F-Lz111ICiMeHdy_Gu6JX%2F-Lz1A_NxMgbjhbSrVL2h%2FRudder%20Core%20Architecture.png?alt=media&token=2c524db9-7c5c-44e9-a351-cbb1c46a8063)
 
