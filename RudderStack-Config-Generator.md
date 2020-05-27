@@ -3,7 +3,14 @@ Rudderstack has two components - the **Control Plane** and the **Data Plane**. T
 The **RudderStack Config Generator** provides the UI to manage the source and destination configurations without needing to signup, etc. All the source and destination configurations stay on your local storage. You can simply export or import the configurations to a JSON file.
 
 ## Setup
-You will need to run the following commands in the specified order:
+
+Before setting up the RudderStack Config Generator, make sure you have RudderStack installed locally. You can find the instructions for setting up RudderStack for the platform of your choice below:
+- Instructions for [Docker](https://docs.rudderstack.com/getting-started/installing-and-setting-up-rudderstack/docker)
+- Instructions for [Kubernetes](https://docs.rudderstack.com/getting-started/installing-and-setting-up-rudderstack/kubernetes)
+- Instructions for a [Native Installation](https://docs.rudderstack.com/getting-started/installing-and-setting-up-rudderstack/native-installation)
+- Instructions for a [Developer Machine Setup](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/developer-machine-setup)
+
+To set up the RudderStack Config Generator, run the following commands in the specified order:
 - `cd utils/config-gen` 
 - `npm install`
 - `npm start`
