@@ -1,6 +1,6 @@
-Rudderstack has two components - the **Control Plane** and the **Data Plane**. The Data Plane reliably delivers your event data. The Control Plane manages the configuration of your sources and destinations. This configuration can also be read from a file instead of the Control Plane if you don't wish to use our hosted Control Plane.
+RudderStack has two major components - the **Control Plane** and the **[Data Plane](https://docs.rudderstack.com/getting-started/rudderstack-data-plane-architecture)**. The Data Plane reliably delivers your event data, while the Control Plane manages the configuration of your sources and destinations. This configuration can also be read from an external JSON file instead of the Control Plane if you don't wish to use our hosted Control Plane.
 
-The **RudderStack Config Generator** provides the UI to manage the source and destination configurations without needing to signup, etc. All the source and destination configurations stay on your local storage. You can simply export or import the configurations to a JSON file.
+The **RudderStack Config Generator** provides the UI to manage the source and destination configurations without the need to sign up. All the source and destination configurations stay on your local storage. You can simply export or import the configurations to a JSON file.
 
 ## Setup
 
@@ -11,11 +11,11 @@ Before setting up the RudderStack Config Generator, make sure you have RudderSta
 - Instructions for a [Developer Machine Setup](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/developer-machine-setup)
 
 To set up the RudderStack Config Generator, run the following commands in the specified order:
-- `cd utils/config-gen` 
-- `npm install`
-- `npm start`
+1. `cd utils/config-gen` 
+2. `npm install`
+3. `npm start`
 
-The RudderStack Config Generator starts on the default port i.e., [http://localhost:3000]().
+**Note**: The RudderStack Config Generator can be accessed at [http://localhost:3000]() by default.
 
 On a successful setup, you should see the following:
 
@@ -23,15 +23,18 @@ On a successful setup, you should see the following:
 
 ## Exporting Workspace Configuration
 
-After adding the required sources and destinations, you can export your workspace configuration. This workspace config is required by the RudderStack Server. To learn more about adding sources and destinations in RudderStack, refer to our documentation on [Adding a Source and Destination in RudderStack](https://docs.rudderstack.com/getting-started/adding-source-and-destination-rudderstack).
+After you add the required sources and destinations in the dashboard, as shown above, you can export your workspace configuration by clicking on the **EXPORT** button. The configuration is then exported and saved as a JSON file. This workspace configuration is required to start the RudderStack server.
 
-Update the config variables `configFromFile` and `configJSONPath` to read the workspace config from the exported JSON file.
+**Note:** To learn more about adding sources and destinations in RudderStack, refer to our documentation on [Adding a Source and Destination in RudderStack](https://docs.rudderstack.com/getting-started/adding-source-and-destination-rudderstack).
 
-## Start RudderStack with the Workspace Config File
-Follow these steps:
-- Download the workspace config file on your machine.
-- In `docker-compose.yml`, uncomment `volumes` section under `backend `service. Specify the path to your workspace config.
-- In `build/docker.env`, set the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true`
+To read the workspace configuration from the exported JSON file, you can update the config variables `configFromFile` and `configJSONPath`.
+
+## Starting RudderStack with the Workspace Configuration file
+
+To start RudderStack with the workspace configuration, please follow these steps:
+- Download the workspace configuration file on your machine.
+- In `docker-compose.yml`, uncomment the `volumes` section under `backend `service. Then, specify the path to your workspace config.
+- In `build/docker.env`, set the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE` to `true`
 
 ## Contact Us
 
